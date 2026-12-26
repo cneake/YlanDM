@@ -1,0 +1,51 @@
+{
+  "version": "1.3.26",
+  "time": "2026-12-24 08:01:03",
+  "pass": true,
+  "setup_md5": "1208140278e1b47d5a8823f0d484165d",
+  "setup_size": 549774551,
+  "checks": [
+    {
+      "name": "PYZ 补丁探针 verify_1326.py",
+      "pass": true,
+      "output": [
+        "app                  系统会发临时密码和改密链接到邮箱                 OK",
+        "app                  可收临时密码邮件自助改密                     OK",
+        "app                  忘记密码可收临时密码和改密链接自助改密              OK",
+        "app                  收不到临时密码和改密链接                     OK",
+        "PYZ modules 651 music_source_hint in toc True",
+        "VERIFY PASS",
+        "Error in sitecustomize; set PYTHONVERBOSE for traceback:",
+        "AssertionError: SRE module mismatch"
+      ]
+    },
+    {
+      "name": "纯逻辑验收 test_changelog_1326.py",
+      "pass": true,
+      "output": [
+        "进度从断点字节数起算                                               PASS ",
+        "服务器忽略 Range 时从头重下且 MD5 正确                                PASS ",
+        "区间错位时丢弃进度重下且 MD5 正确                                      PASS ",
+        "416 时丢弃进度重下且 MD5 正确                                      PASS ",
+        "MD5 不符时删 .part 且 resumable=False                         PASS ",
+        "download_target 仍拒绝非 https                               PASS ",
+        "download_target 正常任务放行                                   PASS ",
+        "RESULT PASS 失败项 []"
+      ]
+    },
+    {
+      "name": "更新清单体检",
+      "pass": true,
+      "output": [
+        "version=1.3.26 size=549774551 md5=1208140278e1b47d5a8823f0d484165d changelog=36 版"
+      ]
+    },
+    {
+      "name": "绿色包 CRC / 零用户状态",
+      "pass": true,
+      "output": [
+        "file=2249 CRC=OK 用户状态=0"
+      ]
+    }
+  ]
+}

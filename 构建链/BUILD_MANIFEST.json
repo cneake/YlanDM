@@ -1,0 +1,315 @@
+{
+  "files": [
+    {
+      "path": "YlanDM_1.3.15_win64_修复版.zip",
+      "size": 600409005,
+      "sha256": "a324a939a7a810f5c05b64313b15b207565609758bfdc0c17befb10c9ca1695f",
+      "md5": "177d2267ae9f169448d3426b58359403",
+      "mtime": 1797293570
+    },
+    {
+      "path": "YlanDM_1.3.15_win64_更新窗修复版.zip",
+      "size": 600413629,
+      "sha256": "0674605ff7b56baceae092340c496899c54c8118271fdf470f22d1463e7fb80a",
+      "md5": "4f260fd8746bf2bf4434203f40ab41af",
+      "mtime": 1797300409
+    },
+    {
+      "path": "YlanDM_1.3.15_win64_最大化修复版.zip",
+      "size": 600413459,
+      "sha256": "eb42e0bc34712f4ef4d3b64c6eca11e4c26f11531fa111c38f4341d994597070",
+      "md5": "a80a0e9eea0d14a1561456d9bab686c0",
+      "mtime": 1797296507
+    },
+    {
+      "path": "YlanDM_1.3.15_win64_绿色卸载兜底版.zip",
+      "size": 600409705,
+      "sha256": "9360da634e4db72f63e1ad041987e48755201560aabf0749a783d6171e6bd018",
+      "md5": "3363ada599ecc6b5cc1069d181e9246b",
+      "mtime": 1797295760
+    },
+    {
+      "path": "YlanDM_1.3.15_win64_重建.zip",
+      "size": 600410154,
+      "sha256": "bd7115f7ae3d12e72669569f1ff17df58fa3c0ac186d4e9de5eea2b52076507e",
+      "md5": "9ba23f5f343abd5da47ed6040f39ccdf",
+      "mtime": 1797263462
+    },
+    {
+      "path": "YlanDM_1.3.15_win64_首帧修复版.zip",
+      "size": 600414240,
+      "sha256": "8964d431ec79ad91e709a5791e82623227470ee94879848eda327a4f479d55a4",
+      "md5": "83636cf0b5c8e37373c4e9a5732c7aa6",
+      "mtime": 1797301545
+    },
+    {
+      "path": "YlanDM_1.3.16_win64.zip",
+      "size": 600414607,
+      "sha256": "ba00c412820461c55c299f264afb1c85eccd8db33ba588d9fbfcb2a7c0306cfb",
+      "md5": "db58231cc355d4a04f89fbad0b5ba24b",
+      "mtime": 1797301965
+    },
+    {
+      "path": "YlanDM_1.3.17_win64.zip",
+      "size": 600423083,
+      "sha256": "1b4b2770d0ad7c54a58de795119c032fcc75681416481e26064558fe92a14e02",
+      "md5": "88289eaee09ebf800cdec51c24e56ff1",
+      "mtime": 1797303379
+    },
+    {
+      "path": "YlanDM_1.3.18_win64.zip",
+      "size": 600423171,
+      "sha256": "d8f280a68fa638eed606ebb896d5061fc7e9c13ecaf526f674270baaf086dd9a",
+      "md5": "7057c99e42749066d49379c02a4286c9",
+      "mtime": 1797307994
+    },
+    {
+      "path": "YlanDM_1.3.19_win64.zip",
+      "size": 600420649,
+      "sha256": "7cf2146d5f7c0c05531b3943c59112a35f41c109632cf0a5cb8bb051c3c2e00b",
+      "md5": "6cf4ce9b638e58b562a411e8aa2f5cd3",
+      "mtime": 1797329863
+    },
+    {
+      "path": "YlanDM_1.3.20_win64.zip",
+      "size": 600420051,
+      "sha256": "9240b9208ee35e201bc584061f63885c9001b0855cba58660181525cdb6b2168",
+      "md5": "54cdbd2a71fc167cb43ddf3ec3b7e3e8",
+      "mtime": 1797334151
+    },
+    {
+      "path": "YlanDM_1.3.21_win64.zip",
+      "size": 600421891,
+      "sha256": "db63e1466041fca493a26d152a2becee4f7a87a878c91f405ef8463080a0b82d",
+      "md5": "407b04e1a528abfa6570648e6d58d0d2",
+      "mtime": 1797345870
+    },
+    {
+      "path": "YlanDM_1.3.22_win64.zip",
+      "size": 600426381,
+      "sha256": "525416f289fa55b6c89b58cc117ae94a0a4f5012df3666c3975c5fb1009c788e",
+      "md5": "dfbf619f2790472be0694c460eaf5dd6",
+      "mtime": 1797377905
+    },
+    {
+      "path": "YlanDM_1.3.23_win64.zip",
+      "size": 600429094,
+      "sha256": "fee4b09cc479d6f65e5c182ffca3f3489c276b7a0b276efb3fa6437fa0065e9d",
+      "md5": "32e6811d0237e1792fc33c1a4f1880c5",
+      "mtime": 1797433855
+    },
+    {
+      "path": "YlanDM_Setup_1.3.15_build446_完好.exe",
+      "size": 548215359,
+      "sha256": "f092fd937dd285b51027cc442f1cb831a0a930b1874eb94e983fa15714b53e39",
+      "md5": "3448c79c5860c196ad731d74a11148db",
+      "mtime": 1797243942
+    },
+    {
+      "path": "YlanDM_Setup_1.3.15_修复版.exe",
+      "size": 548201451,
+      "sha256": "4ef52e9243337f7ff2293b479bf44485fb343bca64ba0a33468ba6176a6b0521",
+      "md5": "a224425732b050720bcc0688324c06ad",
+      "mtime": 1797293755
+    },
+    {
+      "path": "YlanDM_Setup_1.3.15_更新窗修复版.exe",
+      "size": 548205079,
+      "sha256": "ac35ae0672e2fd18454e7d8e00c7160c8181536b2a7c0bf23b8082e8e765ab9b",
+      "md5": "c40b7afddda7ac983d829af08b327bec",
+      "mtime": 1797300552
+    },
+    {
+      "path": "YlanDM_Setup_1.3.15_最大化修复版.exe",
+      "size": 548213755,
+      "sha256": "c96e46224c3aaf4fd2b47dad40a3a3c6155aff9a9456f92d8bdde98e972d50db",
+      "md5": "9d8f1640046ae402950c9f52754bc43a",
+      "mtime": 1797296646
+    },
+    {
+      "path": "YlanDM_Setup_1.3.15_绿色卸载兜底版.exe",
+      "size": 548198205,
+      "sha256": "33e3eb180f57ae2e5045877d75f66526bd87bfff1e31945fc467f5bf1567416f",
+      "md5": "960005de5ee0d4906d23eb5f7f0ce774",
+      "mtime": 1797295887
+    },
+    {
+      "path": "YlanDM_Setup_1.3.15_重建.exe",
+      "size": 548248380,
+      "sha256": "21a09d4a792f6f0dcd984e4a1254652cd75878e4924bbd27454313f61b47b954",
+      "md5": "7e30e7abdde527112c0fd68c6d4b455a",
+      "mtime": 1797263687
+    },
+    {
+      "path": "YlanDM_Setup_1.3.15_首帧修复版.exe",
+      "size": 548227280,
+      "sha256": "d71d6bb2675adc1308c8b6b8c7b34d1b8384f31279dd97b26fae7204b3682dca",
+      "md5": "3cbe729d98a19da61bc501e8a18a6a32",
+      "mtime": 1797301676
+    },
+    {
+      "path": "YlanDM_Setup_1.3.16.exe",
+      "size": 548218610,
+      "sha256": "9f3c060ca79cdb74133d4c77bb42a65dd6c6e3c95b78f98078fdc7da1294977d",
+      "md5": "6f1f7bd75d2e8c44f9ececb7d4439ffd",
+      "mtime": 1797302092
+    },
+    {
+      "path": "YlanDM_Setup_1.3.17.exe",
+      "size": 548227181,
+      "sha256": "9c743dc433c588e9f2bc472591db782ee8061ec4383f7aeb18eac63d14999376",
+      "md5": "9880a627155918bfddbb87411bc03f51",
+      "mtime": 1797303505
+    },
+    {
+      "path": "YlanDM_Setup_1.3.18.exe",
+      "size": 548231603,
+      "sha256": "4ed29755cafa6f8f0941b87a3b15d76f1ff8e161ca1a87fc9fbed7f2964e4815",
+      "md5": "c9c801a18225b7355c788eab9f0bd8b4",
+      "mtime": 1797308202
+    },
+    {
+      "path": "YlanDM_Setup_1.3.19.exe",
+      "size": 548245243,
+      "sha256": "6514f4654316fdfc1565a098a154c46be356dbe65a118806bdf56adc50e3b210",
+      "md5": "238def0cbe23d59733448d50d27f72c9",
+      "mtime": 1797330063
+    },
+    {
+      "path": "YlanDM_Setup_1.3.20.exe",
+      "size": 548216317,
+      "sha256": "fd5896e18e5529ff03175f479465701dae9d16f8f45cc72e11ea11600b770653",
+      "md5": "6faf533655ac4b2966833a468512e7a9",
+      "mtime": 1797334502
+    },
+    {
+      "path": "YlanDM_Setup_1.3.21.exe",
+      "size": 548239660,
+      "sha256": "13bb046c079f0225bceea7c2be4d1bfb62a7f4bbc0034ca78ac6fbcd550c2d9d",
+      "md5": "d993f10d56a7b11fe83f79ae65c979c1",
+      "mtime": 1797346079
+    },
+    {
+      "path": "YlanDM_Setup_1.3.22.exe",
+      "size": 548236087,
+      "sha256": "8ba38c796e483c99798afbe3cf5d014cbbed6c114607af75e38aa792714f24b3",
+      "md5": "a9d654dc126a6dfc7d3319141f5746b5",
+      "mtime": 1797378094
+    },
+    {
+      "path": "YlanDM_Setup_1.3.23.exe",
+      "size": 548251549,
+      "sha256": "51d9a1b3c6c833a5cac7092756f772c3e70704c7ecc409971deaadc134d26849",
+      "md5": "ba6c5dad8c5de66a4f1f6de66ee6a27c",
+      "mtime": 1797433729
+    },
+    {
+      "path": "YlanDM_Setup_1.3.24.exe",
+      "size": 548274364,
+      "sha256": "71b3ab7c9626e5f1ff8a684938094d3f72887915f2a3ffbdd99a0f8525c55c4b",
+      "md5": "575e127dc491421465e51749140598cc",
+      "mtime": 1797439507
+    },
+    {
+      "path": "YlanDM_Setup_1.3.25.exe",
+      "size": 549750349,
+      "sha256": "eaeed62315c956990620bea5b15e64fc90537cc20b9df31c5893da0e819e8aa9",
+      "md5": "0a3592e89150d34e0d3d0a71f4ad8f7c",
+      "mtime": 1797912599
+    },
+    {
+      "path": "亚蓝桌面管家_收纳应急恢复包_20261215.zip",
+      "size": 7936,
+      "sha256": "3e54acf28dd58bdfc413785fd00baf04ef3900960e66ea7b2a8002cd0b15b4b0",
+      "md5": "9dd032d5f0111119ff6732610606067b",
+      "mtime": 1797330381
+    },
+    {
+      "path": "构建链/YlanDM_1.3.23.exe",
+      "size": 7206332,
+      "sha256": "41bb5f2123aa9dcfcf2975c627e147973c3cf990b65cb0eaf19273246baee59d",
+      "md5": "32dde4fb20fdf9f77000db23d0d9359d",
+      "mtime": 1797433889
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.15.json",
+      "size": 7810,
+      "sha256": "b9d47de8c4929e93bdc5c19e71e743b7dbd34fe7fa8b0c1df96581d5aa782b3e",
+      "md5": "9a1c01754f12a405f6fdb1f7b037725f",
+      "mtime": 1797297275
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.16.json",
+      "size": 8920,
+      "sha256": "a3898c40922925d10d43c4dbd2101cf6918b0a944adb20bad3ae6cb0f27e575c",
+      "md5": "bc07ae16eedf1f94e7ebcd4e846c67cc",
+      "mtime": 1797302126
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.17.json",
+      "size": 10271,
+      "sha256": "3e76f16c063741ba7db18a078c11bd3c24d4977c9d2293e677c6ad545f4772f1",
+      "md5": "f715bc79c61e6a8fe768deb3d1ecdd03",
+      "mtime": 1797303535
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.18.json",
+      "size": 10692,
+      "sha256": "cb1d26e20069ef27bec836eeab404d8ab328c1292141e427fc64097a6ff21fb9",
+      "md5": "c5eb1428f5d5cbcf0c0b8a66793bd234",
+      "mtime": 1797308228
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.19.json",
+      "size": 11562,
+      "sha256": "be00bf477cd60c0e5c5be0039d2b6cae97c25fb957d04c7f6064a6eb41ef009c",
+      "md5": "25c6285c97aa8d5638eef9b177c1df9f",
+      "mtime": 1797330090
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.20.json",
+      "size": 12443,
+      "sha256": "da4f5bcc26468c2f784ece5da7f3e4540cca35d7fdc2daa8b02bf02980b72881",
+      "md5": "5546963adf4206f8117b581ade02c609",
+      "mtime": 1797335243
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.21.json",
+      "size": 13196,
+      "sha256": "1ab4405b6a2150bc3202c25d201e44b67bab6bfe627a3dce962b6056aedd8292",
+      "md5": "49f95947b9bd1512c5b61ffc56a93e6c",
+      "mtime": 1797346100
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.22.json",
+      "size": 14094,
+      "sha256": "9eda1a13dfddc914093a039eb8103db03b4fedc1062432ce91953bc2852d37b7",
+      "md5": "54cd7176abf99bae53a27914baae410f",
+      "mtime": 1797378114
+    },
+    {
+      "path": "构建链/YlanDM_update_1.3.23.json",
+      "size": 28752,
+      "sha256": "6fd0283cc0658a9d0de4fe11d00f4747f8913a3146ce02a6d6c5503f7dea2f8c",
+      "md5": "4110ebca91cb9df2258cb65cfc4ed613",
+      "mtime": 1797433889
+    },
+    {
+      "path": "构建链/YlanDM_update_线上1.3.15_1035.json",
+      "size": 7820,
+      "sha256": "d62f7e20e8662ffc86d2c32367eca1157cc1ff2001608f44c25d1d3e7dd8967b",
+      "md5": "48703b25f1fd0c66319db10dbfb989e2",
+      "mtime": 1797301922
+    },
+    {
+      "path": "构建链/YlanDM_update_线上原版_0913.json",
+      "size": 6538,
+      "sha256": "ee1cd304e7bce8763d5f15b6761db5293dda95c917d61ce900391d560fa8ff67",
+      "md5": "e4d9226e7018547b655cbbd9101d881a",
+      "mtime": 1797297251
+    }
+  ],
+  "generated": "2026-12-22 12:10:45",
+  "archive_root": "G:\\_从坏盘救回\\_重建_1.3.15",
+  "count": 44
+}

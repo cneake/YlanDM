@@ -1,0 +1,11 @@
+{
+  "version": "0.2.3",
+  "notes": "GenHub 0.2.3：修复「检测更新 → 下载更新」报 builder error（下载地址被整串 URL 编码，导致 reqwest 无法解析）；改为只对空格做 %20 转义。未登录不再展示历史对话，登出立即清空会话，登录后只加载当前账号的对话；未登录仍可新建并继续当前对话。",
+  "pub_date": "2026-12-25T10:21:11Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNllHeDd4Ry9DM25BUDFCZ2prbGxab1k0cHpXM0pSakpuSjJ5Ny81VWg4VWRxRlNzb3VlZzN6bmhkeEZuZGdZa25TUTF3MzNQKzFoMTF0SWZUSFd1TGozR2pFTmxvY0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkzOTI0CWZpbGU6R2VuSHViXzAuMi4zX3g2NC1zZXR1cC5leGUKQkl1NzdWbDR3OUdJMW93dFhIY21hZDh3ZDN5bkZwWDNnMjJsbUVPTjZlYVRaRVJlQ2xKTjVyTUh3c1hValpKWEtvWVgxTk45UXRTWlF6SU1mQUROQ0E9PQo=",
+      "url": "https://agent.eake.cn/wp-content/downloads/GenHub_0.2.3_x64-setup.exe"
+    }
+  }
+}

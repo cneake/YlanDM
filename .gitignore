@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.exe
+*.zip
+*.7z
+*.log
+out/
+backups/
+备份_*/
+_构建源_用户数据_勿打包/
+ylan_server_cred*

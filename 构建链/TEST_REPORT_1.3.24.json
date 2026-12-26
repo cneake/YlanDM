@@ -1,0 +1,51 @@
+{
+  "version": "1.3.24",
+  "time": "2026-12-17 14:54:37",
+  "pass": true,
+  "setup_md5": "422dc52ed6032214b0d9d1e3ba1dcba4",
+  "setup_size": 548663201,
+  "checks": [
+    {
+      "name": "PYZ 补丁探针 verify_1324.py",
+      "pass": true,
+      "output": [
+        "app              place_popup                      OK",
+        "menu             availableGeometry                OK",
+        "app              _web_guest                       OK",
+        "app              builtin_items                    OK",
+        "PYZ modules 647 diagnostics in toc True",
+        "VERIFY PASS",
+        "Error in sitecustomize; set PYTHONVERBOSE for traceback:",
+        "AssertionError: SRE module mismatch"
+      ]
+    },
+    {
+      "name": "纯逻辑验收 test_changelog_1324.py",
+      "pass": true,
+      "output": [
+        "进度从断点字节数起算                                               PASS ",
+        "服务器忽略 Range 时从头重下且 MD5 正确                                PASS ",
+        "区间错位时丢弃进度重下且 MD5 正确                                      PASS ",
+        "416 时丢弃进度重下且 MD5 正确                                      PASS ",
+        "MD5 不符时删 .part 且 resumable=False                         PASS ",
+        "download_target 仍拒绝非 https                               PASS ",
+        "download_target 正常任务放行                                   PASS ",
+        "RESULT PASS 失败项 []"
+      ]
+    },
+    {
+      "name": "更新清单体检",
+      "pass": true,
+      "output": [
+        "version=1.3.24 size=548663201 md5=422dc52ed6032214b0d9d1e3ba1dcba4 changelog=34 版"
+      ]
+    },
+    {
+      "name": "绿色包 CRC / 零用户状态",
+      "pass": true,
+      "output": [
+        "file=2249 CRC=OK 用户状态=0"
+      ]
+    }
+  ]
+}

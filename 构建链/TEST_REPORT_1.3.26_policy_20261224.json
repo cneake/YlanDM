@@ -1,0 +1,96 @@
+{
+  "version": "1.3.26",
+  "time": "2026-12-24 11:55:58",
+  "pass": true,
+  "setup_md5": "759ca379cee0957eaa31043b1f0b4857",
+  "setup_size": 550043253,
+  "zip_md5": "6eaec3c537bf81759b414e34b3284918",
+  "manifest_md5": "b6f58c65e6b95a3127ba0ff0fcab510d",
+  "checks": [
+    {
+      "name": "封存安装包 md5/size",
+      "pass": true,
+      "output": "550043253 759ca379cee0957eaa31043b1f0b4857"
+    },
+    {
+      "name": "封存绿色包 md5/size",
+      "pass": true,
+      "output": "601050129 6eaec3c537bf81759b414e34b3284918"
+    },
+    {
+      "name": "清单仅更新 size/md5",
+      "pass": true,
+      "output": "version=1.3.26 size=550043253 md5=759ca379cee0957eaa31043b1f0b4857 url=https://pan.baidu.com/s/1SRIQauZPsOxIch-bv18Mqg?pwd=yl11"
+    },
+    {
+      "name": "绿色包 CRC / 零用户状态",
+      "pass": true,
+      "output": "files=2249 CRC=OK state=0 inner_exe=2129b0eac6661fd3659df37252aff46a"
+    },
+    {
+      "name": "探针 verify_1326.py",
+      "pass": true,
+      "output": "VERIFY PASS\nError in sitecustomize; set PYTHONVERBOSE for traceback:\nAssertionError: SRE module mismatch"
+    },
+    {
+      "name": "探针 verify_update_policy_pkg_20261223.py",
+      "pass": true,
+      "output": "VERIFY POLICY PASS\nError in sitecustomize; set PYTHONVERBOSE for traceback:\nAssertionError: SRE module mismatch"
+    },
+    {
+      "name": "探针 verify_junk_ext_pkg_20261223.py",
+      "pass": true,
+      "output": "VERIFY JUNK EXT PASS\nError in sitecustomize; set PYTHONVERBOSE for traceback:\nAssertionError: SRE module mismatch"
+    },
+    {
+      "name": "说明区完整显示验收",
+      "pass": true,
+      "output": "QT_RENDER DOC_H 154.6 VIEW_H 162.0\nINTRO_FITS_OK\nVERIFY JUNK WINDOW INTRO PASS"
+    },
+    {
+      "name": "单测 test_update_policy_20261222.py",
+      "pass": true,
+      "output": "PASS t_success_clears\nPASS t_three_failures_stop\nALL GREEN"
+    },
+    {
+      "name": "单测 test_update_policy_flow_20261222.py",
+      "pass": true,
+      "output": "PASS 完整循环回归：首次发现 → 失败说原因 → 冷却 → 3 次静默 → 新版重开 → 已装好自愈\nALL GREEN"
+    },
+    {
+      "name": "单测 test_skip_version_ui_20261223.py",
+      "pass": true,
+      "output": "新版发布后跳过失效                                  PASS\n策略判定 skipped                               PASS\nRESULT PASS (14/14)"
+    },
+    {
+      "name": "单测 test_junk_scan_ext_20261223.py",
+      "pass": true,
+      "output": "PASS 本机实扫所有命中项均在白名单内\nSCAN_SUMMARY [('temp', 1794, 843252228), ('browser', 1574, 216084378), ('thumbs', 25, 6350208), ('reports', 20, 523454), ('logs', 36, 1761280), ('prefetch', 33, 1270774), ('update', 2, 5165976), ('empty', 43, 0), ('gpu', 56, 1501961), ('dev', 8112, 1830445197), ('app', 0, 0), ('browser_more', 14, 44192906), ('delivery', 0, 0)]\nRESULT 47 PASS, 0 FAIL"
+    },
+    {
+      "name": "单测 test_toolcard_desc_20261224.py",
+      "pass": true,
+      "output": "WRAP 打开 Windows 控制面板 -> 打开 Windows | 控制面板\nVERTICAL_FITS_OK\nVERIFY TOOL CARD DESC PASS"
+    },
+    {
+      "name": "单测 test_changelog_1326.py",
+      "pass": true,
+      "output": "download_target 仍拒绝非 https                               PASS \ndownload_target 正常任务放行                                   PASS \nRESULT PASS 失败项 []"
+    },
+    {
+      "name": "单测 test_tools_drag_20261224.py",
+      "pass": true,
+      "output": "CARD_CLICK_OK\nBUTTON_NO_DRAG_OK\nVERIFY TOOLS DRAG PASS"
+    },
+    {
+      "name": "单测 test_tools_scroll_20261224.py",
+      "pass": true,
+      "output": "STATIC_WIRING_OK\nQT_SCROLL_OK max_scroll=322 thumb_h=501\nVERIFY TOOLS SCROLL PASS"
+    },
+    {
+      "name": "单测 test_boot_placeholder_20261224.py",
+      "pass": true,
+      "output": "BOOT_PLACEHOLDER PASS: user frame -> spring static -> default static"
+    }
+  ]
+}

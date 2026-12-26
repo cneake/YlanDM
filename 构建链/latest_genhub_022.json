@@ -1,0 +1,11 @@
+{
+  "version": "0.2.2",
+  "notes": "GenHub 0.2.2：左侧「模型」分组新增「自定义配置」（一键配置之后第二项），居中遮罩弹窗、不影响主界面；支持「快速填充预设 / 自定义配置」双页签，可新建自定义 Provider（ID / 名称 / 接口地址 / API Key / 模型）并一键激活；下拉改为与一键配置同款深色滚动面板；修复自定义配置弹窗调用未注册命令、以及只能选已有 Provider 的问题。",
+  "pub_date": "2026-12-25T06:29:27Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNllHeDd4Ry9DM3ArOWZ1V212ZGc1NFd2ai9NSXBFTHgwMEdjbTVkOWZNOHhlYkI0bHprWHUwRlluS2FjS3lMNzNQcmE0dlNJaVQwcEd0MWRXdnBKdW5CTlc2a25wNWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgwMDc2CWZpbGU6R2VuSHViXzAuMi4yX3g2NC1zZXR1cC5leGUKUlVGVzR1TVY3QitkVHYxZ2hITXZmNjY0RHZWVFRHRFU1eXVNZDRKWUxJN244L3Z4TWVzMWJLZ2pSU3BuaFk4bzZzY2d0bFF5bjlYWnlKT3c1a0NmQUE9PQo=",
+      "url": "https://agent.eake.cn/wp-content/downloads/GenHub_0.2.2_x64-setup.exe"
+    }
+  }
+}
